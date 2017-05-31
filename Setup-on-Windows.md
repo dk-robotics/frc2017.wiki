@@ -1,0 +1,1 @@
+This page is a guide for importing the project on windows, and uploading it to the robot afterwards.
