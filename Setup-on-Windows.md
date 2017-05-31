@@ -7,4 +7,4 @@ We would recommend to use eclipse for the IDE, as it is the easiest to get up an
 
 Follow this guide https://wpilib.screenstepslive.com/s/4485/m/13503/l/599679-installing-eclipse-c-java
 
-> NOTE: after installing WPILib, remember to set your 4 digit team number, (Window -> Preferences -> WPILib Preferencen -> Team Number). (HTX team number 6678)
+> NOTE: after installing WPILib, remember to set your 4 digit team number, (Window -> Preferences -> WPILib Preferencen -> Team Number). (Svendborg HTX team number 6678)
