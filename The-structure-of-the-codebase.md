@@ -1,4 +1,29 @@
 The source code is located under `./frc2017/src/org/usfirst/frc/team6678/robot/`
 
-### [Robot.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/Robot.java)
-Is where the program starts executing
+## [Robot.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/Robot.java)
+This is where the program starts executing from. It is responsible for initializing all of the other classes. It in this class that the main loop is located.
+
+### [Driving.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/Driving.java)
+Handles a higher level control over the motors of the robot. It is used directly by the `Robot.java` class, whilst the robot is in tele operational mode.
+
+#### [CustomMotorDrive.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/CustomMotorDrive.java)
+This class is responsible for low-level driving mechanics. Things like:
+- Communicating with the physical motors
+- Acceleration and deceleration
+- Various methods for controlling the robot
+
+The class is a more complex replacement of the [RobotDrive](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599700-getting-your-robot-to-drive-with-the-robotdrive-class) class, from the WPILib.
+
+## Autonomous
+Classes located in the autonomous package, `org.usfirst.frc.team6678.robot.autonomous`.
+
+All classes in this package, is for controlling the robot autonomously. It includes some helper classes to make it easier to make the robot run autonomously.
+
+### [AutonomousHandler.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/autonomous/AutonomousHandler.java)
+This class is responsible for handling autonomous controlling of the robot. It is directly referenced in `Robot.java`, when the robot is in autonomous mode.
+
+## BackgroundTasks
+Classes located in the backgroundTasks package, `org.usfirst.frc.team6678.robot.backgroundTasks`
+
+All classes in this package, is for handling miscellanelous background tasks, like retrieving sensor values etc.
+It also contains helper functions used for driving mechanics, among others.
