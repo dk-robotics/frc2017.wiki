@@ -27,3 +27,11 @@ Classes located in the backgroundTasks package, `org.usfirst.frc.team6678.robot.
 
 All classes in this package, is for handling miscellaneous background tasks, like retrieving sensor values etc.
 It also contains helper functions used for driving mechanics, among others.
+
+##General Guidelines
++ Please keep the number of threads to an absolutely minimum. If background threads are necessary, combine all the tasks that need it in one thread. This may be done in a similar manner as the `BackgroundTaskhandler` singleton handles every `BackgroundTask`s.
+
++ Please divide code into multiple logical classes, and collect these in appropriate packages to help keep this project neatly organized - even when it grows increasingly larger in the future.
+
++ Please document your code carefully. Not what every line of code does; we do understand that part. But please describe what every class and method is designed to do, and maybe with some explanation of how it might be used. Also make sure to use the general JavaDoc syntax with descriptions of the methods, parameters, and return-values. This help to make it easier to understand the broader context of the code.
+
