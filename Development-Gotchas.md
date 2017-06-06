@@ -13,7 +13,7 @@ In no particular order, here are some of the things, that you might not know bef
 
 + `someBool &= someOtherBool`, `someBool |= someOtherBool` and `someBool ^= someOtherBool` are all perfectly valid syntaxes. They do what you might expect; the first equals `someBool = someBool && someOtherBool`, and so forth.
 
-+ The `^` (hat) is XOR - the EXclusive OR,  which is surprisingly useful for inverting values with flags; `boolean shouldPerformAction = isWithinRange() ^ !shouldBeWithInRange`.
++ The `^` (hat) is XOR - the EXclusive OR,  which is surprisingly useful for inverting values with flags; `boolean shouldPerformAction = isWithinRange() ^ !shouldBeWithinRange`.
 
 + `1/2` does not work as most often intended! That snippet performs an integer division, giving the result of 0. Use instead `1/2.0` or `1/2d`. Likewise, use `10_000_000L` for explicitly telling that you are using a long number.
 
