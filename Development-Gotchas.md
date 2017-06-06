@@ -5,7 +5,7 @@ In no particular order, here are some of the things, that you might not know bef
 
 + Use British/American characters only; even though Java has full UTF-8 support, the WPILib does sadly not. So do not use Æ,Ø,Å,é and so forth - not even in comments!
 
-+ We use the [ternary operator](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op2.html) (the inline if statement) quite often to reduce clutter. It has the syntax `condition ? then : else`, and if you stack/nest or `&&`, `||` them together, be sure to use paratheses; otherwise you may get some unexpected results.
++ We use the [ternary operator](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op2.html) (the inline if statement) quite often to reduce clutter. It has the syntax `condition ? then : else`, and if you stack/nest or `&&`, `||` them together, be sure to use parentheses; otherwise you may get some unexpected results.
 
 + The `&&` and `||` performs conditional test on two boolean operators. These are short-circuited, meaning they will not perform any redundant tests. This is especially useful when checking for instances that may be `null`. If we let `objA = null`, then this `if(objA == null || objA.someProperty == b) return;` works flawlessly, while `if(objA == null | objA.someProperty == b) return;` will cast an NullPointerException. Therefor be extremely careful regarding usage of the latter approach.
 
