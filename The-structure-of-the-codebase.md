@@ -12,12 +12,12 @@ This class is responsible for low-level driving mechanics. Things like:
 - Acceleration and deceleration
 - Various methods for controlling the robot
 
-The class is a more complex replacement of the [RobotDrive](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599700-getting-your-robot-to-drive-with-the-robotdrive-class) class, from the WPILib.
+The class is a more complex and customized replacement for the [RobotDrive](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599700-getting-your-robot-to-drive-with-the-robotdrive-class) class, from the WPILib.
 
 ## Autonomous
 Classes located in the autonomous package, `org.usfirst.frc.team6678.robot.autonomous`.
 
-All classes in this package, is for controlling the robot autonomously. It includes some helper classes to make it easier to make the robot run autonomously.
+All classes in this package are for controlling the robot autonomously. It includes some helper classes to make it easier to make the robot run autonomously.
 
 ### [AutonomousHandler.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/autonomous/AutonomousHandler.java)
 This class is responsible for handling autonomous controlling of the robot. It is directly referenced in `Robot.java`, when the robot is in autonomous mode.
@@ -25,5 +25,5 @@ This class is responsible for handling autonomous controlling of the robot. It i
 ## BackgroundTasks
 Classes located in the backgroundTasks package, `org.usfirst.frc.team6678.robot.backgroundTasks`
 
-All classes in this package, is for handling miscellanelous background tasks, like retrieving sensor values etc.
+All classes in this package, is for handling miscellaneous background tasks, like retrieving sensor values etc.
 It also contains helper functions used for driving mechanics, among others.
