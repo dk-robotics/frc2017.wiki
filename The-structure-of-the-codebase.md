@@ -28,7 +28,7 @@ Classes located in the backgroundTasks package, `org.usfirst.frc.team6678.robot.
 All classes in this package, is for handling miscellaneous background tasks, like retrieving sensor values etc.
 It also contains helper functions used for driving mechanics, among others.
 
-##General Guidelines
+## General Guidelines
 + Please keep the number of threads to an absolutely minimum. If background threads are necessary, combine all the tasks that need it in one thread. This may be done in a similar manner as the `BackgroundTaskhandler` singleton handles every `BackgroundTask`s.
 
 + Please divide code into multiple logical classes, and collect these in appropriate packages to help keep this project neatly organized - even when it grows increasingly larger in the future.
