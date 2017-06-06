@@ -14,4 +14,4 @@ If you want to use another IDE than Eclipse.
 > NOTE: You will not be able to upload to the robot, without the WPILib plugin for Eclipse
 
 1. Import the project into your IDE
-2. Add the libraries from the `lib/` folder, to your project
+2. Add the libraries from the `libs/` folder, to your project
