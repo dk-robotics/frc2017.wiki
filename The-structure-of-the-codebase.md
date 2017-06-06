@@ -4,7 +4,7 @@ The source code is located under `./frc2017/src/org/usfirst/frc/team6678/robot/`
 This is where the program starts executing from. It is responsible for initializing all of the other classes. It in this class that the main loop is located.
 
 ### [Driving.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/Driving.java)
-Handles a higher level control over the motors of the robot. It is used directly by the `Robot.java` class, whilst the robot is in tele operational mode.
+Handles a higher level control over the motors of the robot. It is used directly by the `Robot.java` class, whilst the robot is in tele-operational mode.
 
 #### [CustomMotorDrive.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/CustomMotorDrive.java)
 This class is responsible for low-level driving mechanics. Things like:
@@ -20,7 +20,7 @@ Classes located in the autonomous package, `org.usfirst.frc.team6678.robot.auton
 All classes in this package are for controlling the robot autonomously. It includes some helper classes to make it easier to make the robot run autonomously.
 
 ### [AutonomousHandler.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/autonomous/AutonomousHandler.java)
-This class is responsible for handling autonomous controlling of the robot. It is directly referenced in `Robot.java`, when the robot is in autonomous mode.
+This class is responsible for handling autonomous controlling of the robot. It is directly referenced in `Robot.java` when the robot is in autonomous mode.
 
 ## BackgroundTasks
 Classes located in the backgroundTasks package, `org.usfirst.frc.team6678.robot.backgroundTasks`
@@ -29,9 +29,10 @@ All classes in this package, is for handling miscellaneous background tasks, lik
 It also contains helper functions used for driving mechanics, among others.
 
 ## General Guidelines
-+ Please keep the number of threads to an absolutely minimum. If background threads are necessary, combine all the tasks that need it in one thread. This may be done in a similar manner as the `BackgroundTaskhandler` singleton handles every `BackgroundTask`s.
++ Please keep the number of threads to an absolutely minimum. If background threads are necessary, combine all the tasks that need it in one thread. This may be done in a similar manner as the `BackgroundTaskhandler` Singleton handles every `BackgroundTask`s.
 
 + Please divide code into multiple logical classes, and collect these in appropriate packages to help keep this project neatly organized - even when it grows increasingly larger in the future.
 
-+ Please document your code carefully. Not what every line of code does; we do understand that part. But please describe what every class and method is designed to do, and maybe with some explanation of how it might be used. Also make sure to use the general JavaDoc syntax with descriptions of the methods, parameters, and return-values. This help to make it easier to understand the broader context of the code.
++ Please document your code carefully. Not what every line of code does; we do understand that part. But please describe what every class and method is designed to do, and maybe with some explanation of how it might be used. Also make sure to use the general JavaDoc syntax with descriptions of the methods, parameters, and return-values. This helps to make it easier to understand the broader context of the code.
 
++ All the code called from the `*Periodic()` methods in `Robot.java` needs to be executed in no more than 20ms - and preferably a lot less. Therefore, background threads are a necessity in some cases, eg image processing, and web server requests. Essentially all the code that is _not_ processed in a separate thread need to be able to be performed in less than 15-20 ms.
