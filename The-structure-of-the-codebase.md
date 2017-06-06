@@ -35,6 +35,8 @@ It also contains helper functions used for driving mechanics, among others.
 
 + Please document your code carefully. Not what every line of code does; we do understand that part. But please describe what every class and method is designed to do, and maybe with some explanation of how it might be used. Also make sure to use the general JavaDoc syntax with descriptions of the methods, parameters, and return-values. This helps to make it easier to understand the broader context of the code.
 
++ Please provide plenty of logging from your code, anywhere where it _may_ make sense. This helps troubleshooting tremendously and has already helped us fix some unintended bugs. Be aware of the different levels provided in `Log.java`.
+
 + All the code called from the `*Periodic()` methods in `Robot.java` needs to be executed in no more than 20ms - and preferably a lot less. Therefore, background threads are a necessity in some cases, eg image processing, and web server requests. Essentially all the code that is _not_ processed in a separate thread need to be able to be performed in less than 15-20 ms.
 
 + > TODO: We need to decide whether or not to gather sensor inputs constantly, even when we do not use it immediately (if at all).
