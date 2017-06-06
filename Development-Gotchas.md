@@ -11,7 +11,7 @@ In no particular order, here are some of the things, that you might not know bef
 
 + The `&&` and `||` performs conditional test on two boolean operators. These are short-circuited, meaning they will not perform any redundant tests. This is especially useful when checking for instances that may be `null`. If we let `objA = null`, then this `if(objA == null || objA.someProperty == b) return;` works flawlessly, while `if(objA == null | objA.someProperty == b) return;` will cast an NullPointerException. Therefor be extremely careful regarding usage of the latter approach.
 
-+ You can negate boolean values with `!`, and you can negate any other primitive type (short, int, long, byte...) with `~`, but you can not do the opposite (eg negate a boolean value with `~` and a primitive type with `!`).
++ You can negate boolean values with `!`, and you can negate (bitwise complement) any other primitive type (short, int, long, byte...) with `~`, but you can not do the opposite (eg negate a boolean value with `~` and a primitive type with `!`).
 
 + `someBool &= someOtherBool`, `someBool |= someOtherBool` and `someBool ^= someOtherBool` are all perfectly valid syntaxes. They do what you might expect; the first equals `someBool = someBool && someOtherBool`, and so forth.
 
