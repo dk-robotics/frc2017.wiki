@@ -1,7 +1,7 @@
 The source code is located under `./frc2017/src/org/usfirst/frc/team6678/robot/`
 
 ## [Robot.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/Robot.java)
-This is where the program starts executing from. It is responsible for initializing all of the other classes. It in this class that the main loop is located.
+This is where the program starts executing from. It is responsible for initializing all of the other classes. It is in this class that the main loop is located (although the actual `main(String[] args)` is located deep into the WPILib framework).
 
 ### [Driving.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/Driving.java)
 Handles a higher level control over the motors of the robot. It is used directly by the `Robot.java` class, whilst the robot is in tele-operational mode.
