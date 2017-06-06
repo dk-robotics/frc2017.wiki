@@ -38,5 +38,5 @@ It also contains helper functions used for driving mechanics, among others.
 + All the code called from the `*Periodic()` methods in `Robot.java` needs to be executed in no more than 20ms - and preferably a lot less. Therefore, background threads are a necessity in some cases, eg image processing, and web server requests. Essentially all the code that is _not_ processed in a separate thread need to be able to be performed in less than 15-20 ms.
 
 + > TODO: We need to decide whether or not to gather sensor inputs constantly, even when we do not use it immediately (if at all).
->Should we eg be fetching data from the Ultrasonic Distance Sensor, even when not directly using it?
->I think we should, but this needs a decision!
+Should we eg be fetching data from the Ultrasonic Distance Sensor, even when not directly using it?
+I think we should, but this needs a decision!
