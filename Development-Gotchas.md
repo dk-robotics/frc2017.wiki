@@ -11,6 +11,10 @@ In no particular order, here are some of the things, that you might not know bef
 
 + You can negate boolean values with `!`, and you can negate any other primitive type (short, int, long, byte...) with `~`, but you can not do the opposite (eg negate a boolean value with `~` and a primitive type with `!`).
 
-+ `someBool &= someOtherBool`, `someBool |= someOtherBool` and `someBool ^= someOtherBool` are all perfectly valid syntaxes. They do what you might expect; the first equals `someBool = someBool & someOtherBool`, and so forth. The `^` (hat) is XOR - the EXclusive OR,  which is surprisingly useful for inverting values with flags.
++ `someBool &= someOtherBool`, `someBool |= someOtherBool` and `someBool ^= someOtherBool` are all perfectly valid syntaxes. They do what you might expect; the first equals `someBool = someBool && someOtherBool`, and so forth.
 
-+ So for example the GeoGebra developer forums [list of gotchas](http://dev.geogebra.org/trac/wiki/GOTCHAs)
++ The `^` (hat) is XOR - the EXclusive OR,  which is surprisingly useful for inverting values with flags.
+
++ `1/2` does not work as most often intended! That snippet performs an integer division, giving the result of 0. Use instead `1/2.0` or `1/2d`. Likewise, use `10_000_000L` for explicitly telling that you are using a long number.
+
++ See for example the GeoGebra developer forum's [list of gotchas](http://dev.geogebra.org/trac/wiki/GOTCHAs)
