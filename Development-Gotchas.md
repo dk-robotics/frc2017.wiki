@@ -9,7 +9,7 @@ In no particular order, here are some of the things, that you might not know bef
 
 + Rather use too many sanity checks than too few. As this code is running on a (partly autonomous) robot, we do _not_ want any possible crashes.
 
-+ The `&&` and `||` performs conditional test on two boolean operators. These are short-circuited, meaning they will not perform any redundant tests. This is especially useful when checking for instances that may be `null`. If we let `objA = null`, then this `if(objA == null || objA.someProperty == b) return;` works flawlessly, while `if(objA == null | objA.someProperty == b) return;` will cast an NullPointerException. Therefor be extremely careful regarding usage of the latter approach.
++ The `&&` and `||` performs conditional test on two boolean operators. These are short-circuited, meaning they will not perform any redundant tests. This is especially useful when checking for instances that may be `null`. If we let `objA = null`, then this `if(objA == null || objA.someProperty == b) return;` works flawlessly, while `if(objA == null | objA.someProperty == b) return;` will cast an NullPointerException. Therefore, be extremely careful regarding usage of the latter approach.
 
 + You can negate boolean values with `!`, and you can negate (bitwise complement) any other primitive type (short, int, long, byte...) with `~`, but you can not do the opposite (eg negate a boolean value with `~` and a primitive type with `!`).
 
@@ -18,5 +18,7 @@ In no particular order, here are some of the things, that you might not know bef
 + The `^` (hat) is XOR - the EXclusive OR,  which is surprisingly useful for inverting values with flags; `boolean shouldPerformAction = isWithinRange() ^ !shouldBeWithinRange`.
 
 + `1/2` does not work as most often intended! That snippet performs an integer division, giving the result of 0. Use instead `1/2.0` or `1/2d`. Likewise, use `10_000_000L` for explicitly telling that you are using a long number.
+
++ [`Math.signum(double d)`](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html#signum-double-) is surprisingly useful! It returns the sign of the number; if `d` is negative, it returns `-1`; if `d` is positive, it returns 1, and if `d` is 0, it returns 0.
 
 + See for example the GeoGebra developer forum's [list of gotchas](http://dev.geogebra.org/trac/wiki/GOTCHAs)
