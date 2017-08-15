@@ -10,7 +10,7 @@ Type in `FRC Plugins` for the `Name` and `http://first.wpi.edu/FRC/roborio/relea
 When prompted to Restart, say yes.
 
 Next, go to the menu `Window -> Preferences -> WPILib Preferences` and set your correct Team Number. It is vital that this number matches the number, that the robot is supplied with under the initialization! Otherwise, your code will never be run.
-> The Team Number for Svendborg Tekniske Gymnasium is 
+> The Team Number for Svendborg Tekniske Gymnasium is 6678
 
 
 Congratulations, your plugin should now be installed, and you are ready to take off!
