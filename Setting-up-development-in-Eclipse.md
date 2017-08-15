@@ -15,4 +15,7 @@ Next, go to the menu `Window -> Preferences -> WPILib Preferences` and set your 
 
 Congratulations, your plugin should now be installed and everything is set up, and you are ready to take off!
 
+
+Optional; we would strongly recommend installing a dark theme for Eclipse. This can be done by `Help -> Eclipse Marketplace...` and searching for 'Dark Theme' and hitting install.
+
 > If you have problems installing everything, please refer to the official [WPILib instructions](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599681-installing-eclipse-c-java)
