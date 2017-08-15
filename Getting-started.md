@@ -1,4 +1,4 @@
-#A guide to setup and run the project
+# A guide to setup and run the project
 
 While the [documentation for WPILib](https://wpilib.screenstepslive.com/s/4485) is quite excellent in general, there are topics that we would have liked to be easier accessible.
 
