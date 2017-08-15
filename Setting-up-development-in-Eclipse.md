@@ -13,6 +13,6 @@ Next, go to the menu `Window -> Preferences -> WPILib Preferences` and set your 
 > The Team Number for Svendborg Tekniske Gymnasium is 6678
 
 
-Congratulations, your plugin should now be installed, and you are ready to take off!
+Congratulations, your plugin should now be installed and everything is set up, and you are ready to take off!
 
 > If you have problems installing everything, please refer to the official [WPILib instructions](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599681-installing-eclipse-c-java)
