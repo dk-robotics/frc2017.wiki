@@ -1,5 +1,3 @@
-> Please note that this article is still in progress...
-
 If you, like some of us, prefer to develop in a specific IDE, that is _not_ Eclipse, read on here!
 
 Internally in our team, we use Netbeans and IntelliJ IDEA alongside Eclipse and are therefore going to focus on these in this article. But the general approach should be similar in other IDE's as well.
@@ -25,7 +23,7 @@ In IntelliJ, go to the menu `File -> New -> Project from Existing Sources...` an
 
 > Notice that this DK-Robotics FRC project contains four `.jar` files, that are automatically linked as libraries. These files are located in `frc2017/libs`. It is vital that you include these files! So be sure to do so, if you create your own new project, that you intend to develop outside of Eclipse.
 
-### Building and running the project
+## Building and running the project
 As long as the dependencies/libraries are correctly imported (as they are in this Github project, as stated in the note above), you can build the project just like you are used to doing in both Netbeans and IntelliJ. This might be a nice way to check for any possible syntax errors.
 
 Unfortunately, though, it is _not_ possible to upload the project to the RoboRIO and run it, as the FRC WPILib plugin is _only_ available in Eclipse...
