@@ -1,11 +1,9 @@
-> Writing is currently ongoing...
-
 # Preparing development with Java in Eclipse
 It is assumed that you have downloaded and installed [Eclipse](http://www.eclipse.org/downloads/), and that Java (including the JDK - Java Development Kit) is installed and properly configured in Eclipse. This should all be done be standard while installing Eclipse, so it will usually not be a problem.
 
 > We have tested and used Eclipse Mars, Eclipse Neon, and Eclipse Oxygen with success, and any newer version should support everything in the future as well
 
-Once everything is up and running, go to `Help -> Install New Software...` and click `Add...` to the upper right in the appearing dialog.
+Once Eclipse is up and running, go to `Help -> Install New Software...` and click `Add...` to the upper right in the appearing dialog.
 Type in `FRC Plugins` for the `Name` and `http://first.wpi.edu/FRC/roborio/release/eclipse/` as the `Location` and click `OK`. Next click `Select All` followed by `Next>` and `Next>` again. Accept the License Agreement and click `Finish`. The FRC Plugins should now be installed in the background. You may be prompted that you are installing an insecure plugin, but this can simply be ignored; just let it install anyway, as it is merely a question of a missing package signature.
 When prompted to Restart, say yes.
 
