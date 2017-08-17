@@ -1,5 +1,23 @@
 The source code is located under `./frc2017/src/org/usfirst/frc/team6678/robot/`
 
+**File tree**
+- Robot.java
+- Log.java
+- CustomMotorDrive.java
+- Driving.java
+- WebServerHandler.java
+- backgroundTasks
+    - BackgroundTask.java (interface)
+    - BackgroundTaskHandler.java (Singleton)
+    - ButtonSwitchState.java
+    - UltraSonicDistanceSensor.java
+- autonomous
+    - Autonomous.java (interface)
+    - AutonomousHandler.java
+    - Turn.java
+- simulations (solely for testing purposes)
+    - AccelerationTest.java
+
 ## [Robot.java](https://github.com/dk-robotics/frc2017/blob/master/src/org/usfirst/frc/team6678/robot/Robot.java)
 This is where the program starts executing from. It is responsible for initializing all of the other classes. It is in this class that the main loop is located (although the actual `main(String[] args)` is located deep into the WPILib framework).
 
