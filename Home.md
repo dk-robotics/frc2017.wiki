@@ -18,5 +18,5 @@ As it is sadly not possible to order the pages in the sidebar to the right as we
 - [Installing and preparing Eclipse for FRC development (in Java)](https://github.com/dk-robotics/frc2017/wiki/Setting-up-development-in-Eclipse)
 - [Quick intro to creating or contributing to a FRC project in Eclipse](https://github.com/dk-robotics/frc2017/wiki/Beginning-development-(Eclipse))
 - [An overview of and introduction to the functioning of this project's codebase](https://github.com/dk-robotics/frc2017/wiki/Structure-of-the-codebase)
-    - Test
+    - [This also contains instructions on general guidelines for the code](https://github.com/dk-robotics/frc2017/wiki/Structure-of-the-codebase#general-guidelines)
 - [Development Gotcha's - miscellaneous weird behaviours and nice-to-know things](https://github.com/dk-robotics/frc2017/wiki/Development-Gotchas)
