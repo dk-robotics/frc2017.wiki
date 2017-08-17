@@ -7,6 +7,7 @@ This project is implementing the necessary code to control a robot in the FRC. W
 You can navigate through our different articles in the sidebar to the right. Hopefully, you will be able to fetch all the necessary information to get you started. We can't wait to see your creations and contributions!
 
 **Site tree**
+
 As it is sadly not possible to order the pages in the sidebar to the right as we would like to, we instead provide a quick overview of the different pages below here
 
 - [Home - Overview - This article](https://github.com/dk-robotics/frc2017/wiki)
