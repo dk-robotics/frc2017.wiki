@@ -16,6 +16,7 @@ As it is sadly not possible to order the pages in the sidebar to the right as we
 - [Home - Overview - This article](https://github.com/dk-robotics/frc2017/wiki)
 - [Getting started - Preparing the NI RoboRIO unit](https://github.com/dk-robotics/frc2017/wiki/Getting-started)
 - [Installing and preparing Eclipse for FRC development (in Java)](https://github.com/dk-robotics/frc2017/wiki/Setting-up-development-in-Eclipse)
+    - [If you prefer another IDE, like Netbeans or IntelliJ](https://github.com/dk-robotics/frc2017/wiki/Developing-in-other-IDEs)
 - [Quick intro to creating or contributing to a FRC project in Eclipse](https://github.com/dk-robotics/frc2017/wiki/Beginning-development-(Eclipse))
 - [An overview of and introduction to the functioning of this project's codebase](https://github.com/dk-robotics/frc2017/wiki/Structure-of-the-codebase)
     - [This also contains instructions on general guidelines for the code](https://github.com/dk-robotics/frc2017/wiki/Structure-of-the-codebase#general-guidelines)
