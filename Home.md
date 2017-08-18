@@ -1,4 +1,4 @@
-**Welcome to the frc2017 wiki!**
+**Welcome to the DK-Robotics frc2017 wiki!**
 
 This wiki is intended to guide you, me and other developers in the future to get started using and contributing to this project.
 
