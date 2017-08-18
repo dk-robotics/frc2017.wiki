@@ -26,12 +26,19 @@ In IntelliJ, go to the menu `File -> New -> Project from Existing Sources...` an
 ## Building and running the project
 As long as the dependencies/libraries are correctly imported (as they are in this Github project, as stated in the note above), you can build the project just like you are used to doing in both Netbeans and IntelliJ. This might be a nice way to check for any possible syntax errors.
 
-Unfortunately, though, it is _not_ possible to upload the project to the RoboRIO and run it, as the FRC WPILib plugin is _only_ available in Eclipse...
+Unfortunately, though, it is _not_ possible to upload the project to the RoboRIO and run it, as the FRC WPILib plugin is _only_ available in Eclipse... At least not the way it is done in Eclipse:
 
-The good news, however, is that Eclipse will automatically synchronize the projects and all the files, when you save or build the project from any other IDE. Therefore, you can just have Eclipse hanging around in the background, do all your coding/development in Netbeans or IntelliJ (or both, since they all reflect file changes in the background), and merely use Eclipse to upload and run the code on the robot.
+Thankfully, the team behind WPILib have done much to as many standards as possible, which means we can use the underlying scripts/build files! Inside the project folder `frc2017/` resides a file named `build.xlm`, which is the Ant build task, that the Eclipse plugin calls.
 
-This is our current approach, and even though it is not ideal, it is actually working quite fine.
+Therefore, we can just run that build file from the Terminal/CLI/CMD, by navigating to the project folder `cd somefilepath/frc2017` and typing `ant` in the console. This will automatically run the correct file, and do all the magic, including downloading the compiled project (FRCUserProgram.jar) to the robot and running it! (providing [Ant](http://ant.apache.org/manual/install.html) is installed on your machine)
 
-> We are currently investigating how it might be possible to compile the project, upload it to the robot, and run it from other IDE's than Eclipse (via terminal/CLI)... We think that it should be possible by some Ant-task/build, but we haven't figured out how, just yet. If you know how, please let us know!
+Alternatively, IntelliJ actually has some rather nice Ant building capabilities built in. This means that you can add the `build.xml` file from the project as an Ant build, and then execute that directly from within IntelliJ. This is a nice way of doing it, that practically resembles the function of the Eclipse plugin.
 
-> [This Github Project](https://github.com/Open-RIO/GradleRIO) might be of interest... We will look further into that later on
+> We assume that a similar approach is possible in Netbeans as well, we just haven't figured out how, yet. But the Terminal way of doing it is so nice and easy anyways (especially on Linux and Mac) that we don't really care much
+
+## Synchronization
+Both Eclipse, Netbeans _and_ IntelliJ automatically synchronizes the opened project files (all the .java files) in the background, when they are edited/modified in other applications. This implies that you can have the project open in multiple different IDE's, and use them all to develop the same project and modify the same files.
+
+This might be useful if you still prefer to use the Eclipse plugin to upload code to the robot, but wants to write your application in a different IDE; you can just have Eclipse hanging around in the background while you edit in your preferred IDE, and quickly switch back to Eclipse just to upload the code, and back again.
+
+Another really nice implication is that you can switch between different git branches in any of the IDE's, via the terminal/CLI _and_ an application like SourceTree or GitKraken, and your changes/checkouts in any of those applications will automatically appear and be reflected in every of the other applications!
