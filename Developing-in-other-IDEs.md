@@ -34,4 +34,4 @@ This is our current approach, and even though it is not ideal, it is actually wo
 
 > We are currently investigating how it might be possible to compile the project, upload it to the robot, and run it from other IDE's than Eclipse (via terminal/CLI)... We think that it should be possible by some Ant-task/build, but we haven't figured out how, just yet. If you know how, please let us know!
 
-> [Thisk Github Project](https://github.com/Open-RIO/GradleRIO) might be of interest... We will look further into that later on
+> [This Github Project](https://github.com/Open-RIO/GradleRIO) might be of interest... We will look further into that later on
