@@ -28,7 +28,7 @@ As long as the dependencies/libraries are correctly imported (as they are in thi
 
 Unfortunately, though, it is _not_ possible to upload the project to the RoboRIO and run it, as the FRC WPILib plugin is _only_ available in Eclipse... At least not the way it is done in Eclipse:
 
-Thankfully, the team behind WPILib have done much to as many standards as possible, which means we can use the underlying scripts/build files! Inside the project folder `frc2017/` resides a file named `build.xlm`, which is the Ant build task, that the Eclipse plugin calls.
+Thankfully, the team behind WPILib have done much to as many standards as possible, which means we can use the underlying scripts/build files directly! Inside the project folder `frc2017/` resides a file named `build.xml`, which is the Ant build task, that the Eclipse plugin calls.
 
 Therefore, we can just run that build file from the Terminal/CLI/CMD, by navigating to the project folder `cd somefilepath/frc2017` and typing `ant` in the console. This will automatically run the correct file, and do all the magic, including downloading the compiled project (FRCUserProgram.jar) to the robot and running it! (providing [Ant](http://ant.apache.org/manual/install.html) is installed on your machine)
 
