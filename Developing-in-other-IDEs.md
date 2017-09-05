@@ -21,14 +21,17 @@ Either way, just click `Finish`, and the magic will happen!
 ### IntelliJ IDEA
 In IntelliJ, go to the menu `File -> New -> Project from Existing Sources...` and navigate to the Eclipse project folder and click `OK`. This will open up the `Import Project` dialog. Select `Import project from external model`, select `Eclipse` and hit `Next` and `Next again`. Everything should already be selected the right way by default, so simply follow the wizard to the end.
 
-> Notice that this DK-Robotics FRC project contains four `.jar` files, that are automatically linked as libraries. These files are located in `frc2017/libs`. It is vital that you include these files! So be sure to do so, if you create your own new project, that you intend to develop outside of Eclipse.
+#### Import required libraries into IntelliJ IDEA
+The DK-Robotics FRC project contains four `.jar` files, that needs to be linked as libraries. These files are located in `frc2017/libs`.
+
+To import these files, go to `File -> Project Structure -> Libraries`, and press the small `+` in the upper left corner, _(New Project Library)_, then select `Java` in the popup dialog. A file chooser window will appear, choose all files inside of `frc2017/libs`, and press `Open`. Press `Okay`, to save the changes.
 
 ## Building and running the project
-As long as the dependencies/libraries are correctly imported (as they are in this Github project, as stated in the note above), you can build the project just like you are used to doing in both Netbeans and IntelliJ. This might be a nice way to check for any possible syntax errors.
+As long as the dependencies/libraries are correctly imported, you can build the project just like you are used to doing in both Netbeans and IntelliJ. This might be a nice way to check for any possible syntax errors.
 
 Unfortunately, though, it is _not_ possible to upload the project to the RoboRIO and run it, as the FRC WPILib plugin is _only_ available in Eclipse... At least not the way it is done in Eclipse:
 
-Thankfully, the team behind WPILib have done much to as many standards as possible, which means we can use the underlying scripts/build files directly! Inside the project folder `frc2017/` resides a file named `build.xml`, which is the Ant build task, that the Eclipse plugin calls.
+Thankfully, the team behind WPILib have done much to follow as many standards as possible, which means we can use the underlying scripts/build files directly! Inside the project folder `frc2017/` resides a file named `build.xml`, which is the Ant build task, that the Eclipse plugin calls.
 
 Therefore, we can just run that build file from the Terminal/CLI/CMD, by navigating to the project folder `cd somefilepath/frc2017` and typing `ant` in the console. This will automatically run the correct file, and do all the magic, including downloading the compiled project (FRCUserProgram.jar) to the robot and running it! (providing [Ant](http://ant.apache.org/manual/install.html) is installed on your machine)
 
