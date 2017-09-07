@@ -1,6 +1,6 @@
 # Preparing development with Java in Eclipse
 
-> This works on both Windows, macOS _and_ Linux (and most likely also Solaris)!
+> This works on both Windows, macOS _and_ Linux!
 
 It is assumed that you have downloaded and installed [Eclipse](http://www.eclipse.org/downloads/), and that Java (including the JDK - Java Development Kit) is installed and properly configured in Eclipse. This should all be done by standard while installing Eclipse, so it will usually not be a problem.
 
